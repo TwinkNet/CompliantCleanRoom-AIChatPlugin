@@ -1,0 +1,31 @@
+gpt-api-key: "your_api_key"
+# This uses GPT-5-NANO with Low reasoning.
+# It should be fairly affordable, and the cost per day should decrease as more items are cached.
+score-threshold: 45
+cache:
+  enabled: true
+  samples-per-hash: 3
+  invalidate-after: 2629800000 # 1 month in milliseconds - change to "false" to never invalidate
+precheck-filter-words:
+# banned: "replacement"
+  fuck: "heck" # this will automatically match "fuck" "fuuuccckkk" "f u c k" or "f.u.ck" or any obvious evasion attempts and replace it with "heck"
+  fucks: "hecks"
+  fucking: "hecking"
+  shit: "dooky"
+  shits: "dookies"
+  shitting: "kidding"
+  shitty: "dookie"
+  fag: "friend"
+  fags: "friends"
+  newfag: "newfriend"
+  newfags: "newfriends"
+  oldfag: "oldfriend"
+  oldfags: "oldfriends"
+  midfag: "midfriend"
+  midfags: "midfriends"
+  faggot: "friend"
+  faggots: "friends"
+  pedo: "bike"
+  pedos: "bikes"
+  pedophile: "bicycle"
+  pedophiles: "bicycles"
